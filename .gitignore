@@ -1,0 +1,9 @@
+node_modules/
+/frontend/
+/static/
+/dist/
+/.forge/
+CODEGEIST_2026_MASTER_BRIEF.md
+*.log
+.env
+.env.local
