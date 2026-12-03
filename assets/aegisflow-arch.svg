@@ -1,0 +1,45 @@
+<svg width="860" height="200" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AegisFlow — Zero-Egress Atlassian Forge SOC Architecture">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .wire { stroke-dasharray: 4 8; animation: flow 1.8s linear infinite; }
+  </style>
+  <defs>
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 20) rotate(25) scale(420 180)">
+      <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="858.5" height="198.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="857" height="197" rx="11" fill="url(#topGlow)"/>
+
+  <text x="26" y="30" fill="#c8a96e" font-size="10.5" font-weight="600" letter-spacing="0.1em" class="mono">CODEGEIST 2026 // ATLASSIAN FORGE SOC WAR ROOM</text>
+  <text x="834" y="30" fill="#10b981" font-size="10.5" font-weight="600" text-anchor="end" class="mono">RUNS ON ATLASSIAN · ZERO DATA EGRESS</text>
+  <line x1="26" y1="44" x2="834" y2="44" stroke="#1f1f23"/>
+
+  <text x="26" y="76" fill="#f5f2ec" font-size="24" font-weight="700" letter-spacing="-0.02em" class="sans">AegisFlow Architecture</text>
+  <text x="26" y="96" fill="#a1a1aa" font-size="12.5" class="sans">Event-driven Jira security triage powered by in-tenant Claude (@forge/llm), Teamwork Graph, and Rovo MCP.</text>
+
+  <!-- 4-Stage Pipeline Boxes -->
+  <path d="M 196 144 L 222 144" stroke="#c8a96e" stroke-width="1.5" class="wire"/>
+  <path d="M 402 144 L 428 144" stroke="#38bdf8" stroke-width="1.5" class="wire"/>
+  <path d="M 608 144 L 634 144" stroke="#10b981" stroke-width="1.5" class="wire"/>
+
+  <rect x="26" y="116" width="170" height="58" rx="8" fill="#101014" stroke="#3f3f46"/>
+  <text x="38" y="137" fill="#e4e4e7" font-size="11" font-weight="600" class="mono">1. JIRA TRIGGER</text>
+  <text x="38" y="155" fill="#71717a" font-size="10" class="mono">avi:jira:created:issue</text>
+
+  <rect x="222" y="116" width="180" height="58" rx="8" fill="#101014" stroke="#c8a96e" stroke-opacity="0.55"/>
+  <text x="234" y="137" fill="#c8a96e" font-size="11" font-weight="600" class="mono">2. CONTEXT FUSION</text>
+  <text x="234" y="155" fill="#a1a1aa" font-size="10" class="mono">Confluence + Teamwork Graph</text>
+
+  <rect x="428" y="116" width="180" height="58" rx="8" fill="#101014" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="440" y="137" fill="#38bdf8" font-size="11" font-weight="600" class="mono">3. ZERO-EGRESS LLM</text>
+  <text x="440" y="155" fill="#a1a1aa" font-size="10" class="mono">@forge/llm · MITRE + Blast</text>
+
+  <rect x="634" y="116" width="200" height="58" rx="8" fill="#101014" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="646" y="137" fill="#10b981" font-size="11" font-weight="600" class="mono">4. CLOSED-LOOP</text>
+  <text x="646" y="155" fill="#a1a1aa" font-size="10" class="mono">Subtasks · SOC2 · 6 MCP Tools</text>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/aegisflow-arch.svg" width="100%" alt="AegisFlow — Zero-Egress Atlassian Forge SOC Architecture" />
+</p>
+
 # AegisFlow — Zero-Egress SOC War Room & Compliance Autopilot
 
 > **Codegeist 2026 Entry** | Built on Atlassian Forge (`Runs on Atlassian` Eligible • Zero External Data Egress)
