@@ -72,9 +72,17 @@ Security Operations Center (SOC) teams face alert fatigue across Jira Service Ma
 
 ---
 
-## 4. Pre-Submit Verification Checklist
-- [ ] Run `forge login` -> `forge deploy -e production --non-interactive` -> `forge install -e production` (Jira & Confluence) -> `forge eligibility -e production`
-- [ ] Enable **Distribution** sharing link in Atlassian Developer Console (`0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`)
-- [ ] Push clean GitHub repository (public)
-- [ ] Record 2m30s demo video (verify Wi-Fi DNS `8.8.8.8` / `1.1.1.1` before recording)
+## 4. Verified Submission Links & Checklist
+- **GitHub Public Repository:** `https://github.com/Karthikjr48/aegisflow`
+- **Privacy Policy:** `https://github.com/Karthikjr48/aegisflow/blob/main/PRIVACY.md`
+- **Atlassian Rovo MCP Endpoint:** `https://mcp.atlassian.com/forge/0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`
+- **Public Judge Installation Link (`Sharing with anyone` · Jira + Confluence):**
+  ```text
+  https://developer.atlassian.com/console/install/0ef8bf11-6d45-4fb3-80c4-5dd870fb291a?signature=AYABeIx%2B03MhUzDyb6uwoz4JJmkAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB8r5lbSFaKWYu7dsaSS4JtwAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDNEA193%2Fzv3l6fRRwAIBEIA7EdsJIKGElMpZCIM6oZ88z9gTsqKeWmHHYIy8YNVHF4sQCho73io3Zr54qNNfGzvzRaUNnrQK5154Y4UAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHblbOYODCSsxsoJLHUAIqRAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMZIzw79DXSK2S8jWwAgEQgDs0WH%2F3GE5qUjyPducstSuRbRM9be%2BBCuPEFXJ3M%2B3TN2zjAbGoUV4pct%2By9XDBz1fGWbKeuhUw30WjDgAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAfdmmpczO5NYQxBaQj6uXXYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxAyrhH2JU6mUoURuACARCAO7VZSi1bRB0d0oQ8YCvm0q2Pd%2FqUhnurBVz0PUsWWJjkEtteLyxwNCOimi9MF3Fh2jjGmAaCnbKnpjpAAgAAAAAMAAAQAAAAAAAAAAAAAAAAANWxis%2FdALdhF1c323T%2FLq%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADL%2BIB1%2FpXvsRAGibZkGzqAQMObzs9W9me6f3zTxoZj0M67WOSS5LvXyal3MMd8JwcXqHXU6P%2FNJ8FFg2ekXvwBjAog%3D&product=confluence&product=jira
+  ```
+
+- [x] Deployed to `production` (`v2.0.0`) & verified `Runs on Atlassian` eligibility
+- [x] Enabled **Distribution (`Sharing with anyone`)** in Atlassian Developer Console (`0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`)
+- [x] Published `PRIVACY.md` & clean public GitHub repository (`https://github.com/Karthikjr48/aegisflow`)
+- [ ] Record 2m30s demo video & upload to YouTube
 - [ ] Submit Devpost form with `Runs on Atlassian` track/eligibility selected
