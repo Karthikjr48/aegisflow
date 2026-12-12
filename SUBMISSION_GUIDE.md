@@ -87,4 +87,4 @@ Security Operations Center (SOC) teams face alert fatigue across Jira Service Ma
 - [x] Enabled **Distribution (`Sharing with anyone`)** in Atlassian Developer Console (`0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`)
 - [x] Published `PRIVACY.md` & clean public GitHub repository (`https://github.com/Karthikjr48/aegisflow`)
 - [x] Uploaded 1080p demo video & cover thumbnail to YouTube (`https://youtu.be/7xxC03JcP4o`)
-- [ ] Submit Devpost form with `Runs on Atlassian` track/eligibility selected
+- [x] Submitted Devpost form (`Apps for Software Teams` + `Best app with Atlassian MCP` bonus prize, confirmed Dec 12, 2026)
