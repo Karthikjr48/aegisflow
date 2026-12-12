@@ -73,6 +73,7 @@ Security Operations Center (SOC) teams face alert fatigue across Jira Service Ma
 ---
 
 ## 4. Verified Submission Links & Checklist
+- **Demo Video (YouTube):** `https://youtu.be/7xxC03JcP4o`
 - **GitHub Public Repository:** `https://github.com/Karthikjr48/aegisflow`
 - **Privacy Policy:** `https://github.com/Karthikjr48/aegisflow/blob/main/PRIVACY.md`
 - **Atlassian Rovo MCP Endpoint:** `https://mcp.atlassian.com/forge/0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`
@@ -84,5 +85,5 @@ Security Operations Center (SOC) teams face alert fatigue across Jira Service Ma
 - [x] Deployed to `production` (`v2.0.0`) & verified `Runs on Atlassian` eligibility
 - [x] Enabled **Distribution (`Sharing with anyone`)** in Atlassian Developer Console (`0ef8bf11-6d45-4fb3-80c4-5dd870fb291a`)
 - [x] Published `PRIVACY.md` & clean public GitHub repository (`https://github.com/Karthikjr48/aegisflow`)
-- [ ] Record 2m30s demo video & upload to YouTube
+- [x] Uploaded 1080p demo video & cover thumbnail to YouTube (`https://youtu.be/7xxC03JcP4o`)
 - [ ] Submit Devpost form with `Runs on Atlassian` track/eligibility selected

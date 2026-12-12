@@ -6,5 +6,6 @@ node_modules/
 CODEGEIST_2026_MASTER_BRIEF.md
 *.log
 *.mp4
+/devpost_gallery/
 .env
 .env.local
